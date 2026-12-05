@@ -8,7 +8,7 @@ technologies:
   - Google Sheets
   - Design Optimization
 featured: true
-image: /assets/images/pedestrian-bridge.png
+image: https://jh2967.github.io/portfolio/assets/images/pedestrian-bridge/pedestrian-bridge.png
 imagealt: Engineering drawing of the optimized Pratt truss pedestrian bridge
 ---
 
