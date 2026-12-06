@@ -5,7 +5,7 @@ description: Thermodynamic analysis of converting an R-134a automotive refrigera
 permalink: /projects/automobile-air-conditioning/
 technologies: [Thermodynamics, Refrigeration Cycles, Engineering Analysis]
 featured: true
-image: /assets/images/Automobile%20AC%20Project/flow-diagram.jpg
+image: "https://jh2967.github.io/portfolio/assets/images/Automobile%20AC%20Project/flow-diagram.jpg"
 imagealt: Vapor-compression refrigeration cycle diagram
 ---
 
