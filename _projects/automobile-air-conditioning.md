@@ -4,6 +4,9 @@ title: Automobile Air-Conditioning Refrigerant Conversion
 description: Thermodynamic analysis of converting an R-134a automotive refrigeration cycle to R-1234yf.
 permalink: /projects/automobile-air-conditioning/
 technologies: [Thermodynamics, Refrigeration Cycles, Engineering Analysis]
+featured: true
+image: /portfolio/assets/images/Automobile%20AC%20Project/flow-diagram.jpg
+imagealt: Vapor-compression refrigeration cycle diagram
 ---
 
 ## Project Overview
