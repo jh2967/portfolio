@@ -1,14 +1,9 @@
 ---
 layout: project
-title: Automobile AC Project
-description: Thermodynamic analysis of converting an R-134a automotive refrigeration cycle to R-1234yf while maintaining cooling performance.
-technologies:
-  - Thermodynamics
-  - Refrigeration Cycles
-  - Engineering Analysis
-featured: true
-image: https://jh2967.github.io/portfolio/assets/images/Automobile AC Project/flow-diagram.jpg
-imagealt: Engineering refrigeration cycles
+title: Automobile Air-Conditioning Refrigerant Conversion
+description: Thermodynamic analysis of converting an R-134a automotive refrigeration cycle to R-1234yf.
+permalink: /projects/automobile-air-conditioning/
+technologies: [Thermodynamics, Refrigeration Cycles, Engineering Analysis]
 ---
 
 ## Project Overview
