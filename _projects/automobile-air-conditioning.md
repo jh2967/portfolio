@@ -51,7 +51,7 @@ The system is evaluated using the same evaporator and condenser temperatures for
 
 The following schematic illustrates the four principal components, refrigerant flow direction, heat-transfer interactions, and compressor work input.
 
-![Refrigeration Cycle Diagram]({{ site.baseurl }}/assets/images/Automobile AC Project/flowdiagram.jpg)
+![Refrigeration Cycle Diagram]({{ '/assets/images/Automobile%20AC%20Project/flow-diagram.jpg' | relative_url }})
 
 The state numbering is used consistently throughout the calculations and performance comparisons.
 
